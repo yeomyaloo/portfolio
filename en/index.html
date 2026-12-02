@@ -192,6 +192,18 @@
     </div>
 
     <div class="project">
+      <div class="head"><h3>Power-star TF — Internal Company-wide Service</h3><span class="period">Aug 2026 – Jan 2027 (planned)</span></div>
+      <div class="sub">3 developers · server infrastructure owner (common modules, security, infra)</div>
+      <ul>
+        <li><span class="tag">Setup</span>Built the dev server with Docker Compose (5 services); exposed a single public port through Nginx and bound DB, Redis and batch to localhost only</li>
+        <li><span class="tag">CI/CD</span>Built CI, auto-deploy and rollback on a GitHub Actions self-hosted runner — commit-SHA image tags, rollback to the last deploy that passed health checks</li>
+        <li><span class="tag">Security</span>Kept secrets outside the repo in a mode-600 file; CI secrets randomly generated and masked per run; Actions pinned to commit SHAs with least privilege; deploy inputs validated to block command injection</li>
+        <li><span class="tag">Dev</span>Fixed a race condition in refresh-token rotation with an atomic Redis Lua script — verified that <b>only 1 of 8 concurrent requests succeeds</b></li>
+      </ul>
+      <div class="chips"><span class="chip">Docker Compose</span><span class="chip">Nginx</span><span class="chip">GitHub Actions</span><span class="chip">Spring Boot</span><span class="chip">React</span><span class="chip">PostgreSQL</span><span class="chip">Redis</span></div>
+    </div>
+
+    <div class="project">
       <div class="head"><h3>EU Dealer Rental Service</h3><span class="period">Jun 2025 –</span></div>
       <div class="sub">Frontend · served in 12 EU countries</div>
       <ul>

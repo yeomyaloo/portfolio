@@ -192,6 +192,18 @@
     </div>
 
     <div class="project">
+      <div class="head"><h3>파워스타 TF — 사내 전사 배포 대상 서비스</h3><span class="period">2026.08 ~ 2027.01 (예정)</span></div>
+      <div class="sub">개발자 3인 · 서버 인프라 담당 (공통·보안·인프라)</div>
+      <ul>
+        <li><span class="tag">구성</span>Docker Compose로 개발 서버(서비스 5개)를 구성, 외부 공개 포트는 Nginx 하나로 줄이고 DB·Redis·배치는 내부에만 바인딩</li>
+        <li><span class="tag">CI/CD</span>GitHub Actions self-hosted runner로 CI·자동 배포·롤백 구축 — 커밋 SHA 이미지 태그, 헬스체크 통과 이력 기준 롤백</li>
+        <li><span class="tag">보안</span>비밀 값을 저장소 밖 권한 600 파일로 분리, CI 비밀 값은 실행마다 무작위 생성·마스킹, Action 커밋 SHA 고정·최소 권한, 배포 입력값 검증으로 명령 주입 차단</li>
+        <li><span class="tag">개발</span>Refresh 토큰 재발급의 경쟁 조건을 Redis Lua 원자 처리로 해결 — <b>동시 요청 8건 중 1건만 성공</b>하도록 테스트로 검증</li>
+      </ul>
+      <div class="chips"><span class="chip">Docker Compose</span><span class="chip">Nginx</span><span class="chip">GitHub Actions</span><span class="chip">Spring Boot</span><span class="chip">React</span><span class="chip">PostgreSQL</span><span class="chip">Redis</span></div>
+    </div>
+
+    <div class="project">
       <div class="head"><h3>딜러 렌탈 서비스 (EU Dealer Rental Service)</h3><span class="period">2025.06 ~</span></div>
       <div class="sub">프론트엔드 · 유럽 12개국 서비스</div>
       <ul>
