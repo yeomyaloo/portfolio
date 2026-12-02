@@ -130,15 +130,24 @@
     header { background: none; padding: 24px 16px; }
     section { box-shadow: none; border: 1px solid #e5e8eb; break-inside: avoid; }
   }
+
+  .lang { display: flex; justify-content: flex-end; gap: 4px; margin: -48px 0 28px; font-size: 13px; }
+  .lang a, .lang span { padding: 4px 12px; border-radius: 999px; }
+  .lang span { background: var(--primary); color: #fff; font-weight: 600; }
+  .lang a { background: var(--card); color: var(--sub); border: 1px solid var(--line); }
+  @media (max-width: 680px) { .lang { margin: -28px 0 20px; } }
+  @media print { .lang { display: none; } }
 </style>
 </head>
 <body>
 <header>
   <div class="wrap">
+    <nav class="lang" aria-label="언어"><span>한국어</span><a href="en/" hreflang="en">English</a></nav>
     <h1>염휘주</h1>
     <div class="role">소프트웨어 엔지니어 · 풀스택 → AI 엔지니어링 · 경력기술서</div>
     <div class="meta">
       <span>🔗 <a href="https://github.com/yeomyaloo">github.com/yeomyaloo</a></span>
+      <span>📝 <a href="https://yeomyaloo.github.io/yeomyaloo.github.io-infra/">학습 블로그 · Docker → Kubernetes → OpenStack</a></span>
       <span>🛠️ Java·Spring 백엔드 · React · AI 에이전트 · 코드 보안</span>
       <span>🛡️ GitHub Security Advisory Reporter (GHSA-fc78-fx83-q5f9)</span>
       <span>🎯 관심 분야: AX · AI · 인프라 · 보안</span>
@@ -293,6 +302,6 @@
     document.getElementById('career').textContent = '약 ' + (y ? y + '년 ' : '') + (m ? m + '개월' : '').trim();
   })();
 </script>
-<footer>© 2026 염휘주 · 경력기술서 · <a href="https://github.com/yeomyaloo">github.com/yeomyaloo</a></footer>
+<footer>© 2026 염휘주 · 경력기술서 · <a href="https://github.com/yeomyaloo">github.com/yeomyaloo</a> · <a href="https://yeomyaloo.github.io/yeomyaloo.github.io-infra/">학습 블로그</a></footer>
 </body>
 </html>

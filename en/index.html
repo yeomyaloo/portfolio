@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hwiju Yeom · Career Profile (Software Engineer)</title>
+<meta name="description" content="Career profile of Hwiju Yeom, a full-stack developer (Java/Spring, React) who builds AI development standards and Cotcha, an AI code security audit agent.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+  :root {
+    --bg: #f7f8fa;
+    --card: #ffffff;
+    --text: #191f28;
+    --sub: #4e5968;
+    --muted: #8b95a1;
+    --line: #eef0f3;
+    --primary: #3182f6;
+    --primary-soft: #e8f3ff;
+    --primary-text: #1b64da;
+    --mint: #00b8a9;
+    --chip: #f2f4f6;
+    --chip-text: #4e5968;
+    --hero-1: #eaf3ff;
+    --hero-2: #f3f0ff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #101217;
+      --card: #191c23;
+      --text: #f2f4f6;
+      --sub: #c5cad3;
+      --muted: #8b95a1;
+      --line: #262a33;
+      --primary: #4c95ff;
+      --primary-soft: #1b2a44;
+      --primary-text: #8fbcff;
+      --mint: #2dd4bf;
+      --chip: #232731;
+      --chip-text: #c5cad3;
+      --hero-1: #15203a;
+      --hero-2: #1d1a33;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Pretendard Variable", "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, -apple-system, sans-serif;
+    font-size: 15.5px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+    word-break: normal;
+  }
+  a { color: var(--primary-text); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 880px; margin: 0 auto; }
+
+  header {
+    background: radial-gradient(1200px 400px at 10% -10%, var(--hero-1), transparent 60%),
+                radial-gradient(900px 380px at 100% 0%, var(--hero-2), transparent 60%),
+                var(--bg);
+    padding: 72px 16px 40px;
+  }
+  header h1 { margin: 0; font-size: 40px; font-weight: 800; letter-spacing: -1px; }
+  header .role { margin-top: 6px; font-size: 18px; font-weight: 600; color: var(--primary); }
+  header .meta { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 8px; font-size: 13.5px; }
+  header .meta span { background: var(--card); color: var(--sub); border: 1px solid var(--line); padding: 6px 12px; border-radius: 999px; box-shadow: 0 1px 2px rgba(0,0,0,.03); }
+
+  main { padding: 0 16px 40px; }
+  section {
+    background: var(--card);
+    border-radius: 20px;
+    padding: 32px;
+    margin-bottom: 16px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.04);
+  }
+  h2 { margin: 0 0 20px; font-size: 22px; font-weight: 800; letter-spacing: -0.4px; }
+  h3 { margin: 0; font-size: 18px; font-weight: 700; letter-spacing: -0.3px; }
+
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 20px; }
+  .card { background: var(--bg); border-radius: 14px; padding: 16px 18px; }
+  .card .k { font-size: 13px; color: var(--muted); }
+  .card .v { font-size: 17px; font-weight: 700; margin-top: 4px; }
+
+  .summary { background: var(--primary-soft); border-radius: 16px; padding: 20px 24px; }
+  .summary > strong { font-size: 13px; color: var(--primary-text); letter-spacing: .5px; }
+  .summary ul { margin: 8px 0 0; padding-left: 18px; }
+  .summary li { margin: 8px 0; color: var(--sub); }
+  .summary li::marker { color: var(--primary); }
+  .summary b { color: var(--text); }
+  .quote { margin: 18px 0 0; font-size: 16px; font-weight: 600; color: var(--text); }
+
+  .org { display: inline-block; font-size: 14px; font-weight: 600; color: var(--primary-text); background: var(--primary-soft); padding: 4px 12px; border-radius: 8px; margin: -4px 0 8px; }
+  .project { padding: 22px 0 8px; border-top: 1px solid var(--line); }
+  .project:first-of-type { border-top: 0; padding-top: 8px; }
+  .head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 12px; align-items: baseline; }
+  .period { font-size: 13.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .sub { font-size: 14px; color: var(--muted); margin: 4px 0 12px; }
+  .project ul { margin: 0 0 10px; padding-left: 18px; }
+  .project li { margin: 6px 0; color: var(--sub); }
+  .project li b { color: var(--text); }
+  .tag { display: inline-block; font-size: 12px; font-weight: 700; color: var(--primary-text); background: var(--primary-soft); padding: 0 7px; border-radius: 6px; margin-right: 6px; line-height: 1.7; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 6px; }
+  .chip { background: var(--chip); color: var(--chip-text); font-size: 12.5px; font-weight: 500; padding: 4px 10px; border-radius: 8px; }
+
+  .metric { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 6px 0 16px; }
+  .metric div { background: var(--bg); border-radius: 14px; padding: 16px; }
+  .metric b { display: block; font-size: 26px; font-weight: 800; color: var(--primary); letter-spacing: -0.5px; }
+  .metric span { font-size: 13px; color: var(--sub); }
+
+  table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
+  th, td { text-align: left; padding: 12px 4px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  tr:last-child th, tr:last-child td { border-bottom: 0; }
+  th { width: 150px; color: var(--muted); font-weight: 600; }
+  td { color: var(--sub); }
+  thead { display: none; }
+
+  footer { text-align: center; color: var(--muted); font-size: 13px; padding: 8px 16px 48px; }
+
+  @media (max-width: 680px) {
+    header { padding: 48px 16px 28px; }
+    header h1 { font-size: 32px; }
+    section { padding: 22px 18px; border-radius: 16px; }
+    .cards, .metric { grid-template-columns: 1fr; }
+    th { width: 96px; }
+  }
+  @media print {
+    body { background: #fff; }
+    header { background: none; padding: 24px 16px; }
+    section { box-shadow: none; border: 1px solid #e5e8eb; break-inside: avoid; }
+  }
+
+  .lang { display: flex; justify-content: flex-end; gap: 4px; margin: -48px 0 28px; font-size: 13px; }
+  .lang a, .lang span { padding: 4px 12px; border-radius: 999px; }
+  .lang span { background: var(--primary); color: #fff; font-weight: 600; }
+  .lang a { background: var(--card); color: var(--sub); border: 1px solid var(--line); }
+  @media (max-width: 680px) { .lang { margin: -28px 0 20px; } }
+  @media print { .lang { display: none; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav class="lang" aria-label="Language"><a href="../" hreflang="ko">한국어</a><span>English</span></nav>
+    <h1>Hwiju Yeom</h1>
+    <div class="role">Software Engineer · Full-Stack → AI Engineering · Career Profile</div>
+    <div class="meta">
+      <span>🔗 <a href="https://github.com/yeomyaloo">github.com/yeomyaloo</a></span>
+      <span>📝 <a href="https://yeomyaloo.github.io/yeomyaloo.github.io-infra/">Study blog · Docker → Kubernetes → OpenStack</a></span>
+      <span>🛠️ Java/Spring backend · React · AI agents · Code security</span>
+      <span>🛡️ GitHub Security Advisory reporter (GHSA-fc78-fx83-q5f9)</span>
+      <span>🎯 Interests: AX · AI · Infra · Security</span>
+      <span>📍 Seoul, South Korea</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section>
+    <h2>Summary</h2>
+    <div class="cards">
+      <div class="card"><div class="k">Experience</div><div class="v"><span id="career">2 yrs 3 mos</span> <span style="font-weight:400;color:var(--muted);font-size:13px">(Sep 2024 – present)</span></div></div>
+      <div class="card"><div class="k">Current role</div><div class="v">Cloit, ES Division · Senior Associate</div></div>
+      <div class="card"><div class="k">Core strengths</div><div class="v">Backend · AI engineering</div></div>
+    </div>
+    <div class="summary">
+      <strong>Highlights</strong>
+      <ul>
+        <li><b>Full-stack delivery</b> — Java/Spring backend APIs and React frontends for production services (automotive customer center, dealer rental service in 12 EU countries)</li>
+        <li><b>Performance</b> — took a ~100K-node common-code tree from endless rendering to <b>under 10 seconds</b>, step by step</li>
+        <li><b>AI dev standards</b> — on a 6-person team, owned the runtime, infra and tools for Claude-based harness engineering, rolled out company-wide</li>
+        <li><b>AI code security</b> — found and reported a real open-source vulnerability with Cotcha, a tool I built; accepted as a GitHub Security Advisory with <b>reporter credit</b></li>
+      </ul>
+      <p class="quote">"I make AI work inside a clear frame — and check the results with numbers."</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+    <div class="org">Cloit · ES Division, Senior Associate (Sep 2024 – present)</div>
+
+    <div class="project">
+      <div class="head"><h3>AI-Based Development Standards</h3><span class="period">2026 – present</span></div>
+      <div class="sub">6-person team · infra &amp; development</div>
+      <ul>
+        <li><span class="tag">Problem</span>Teams using Claude, Codex and other AI tools needed a shared way of working</li>
+        <li><span class="tag">Action</span>Designed the runtime and rules that keep AI inside a defined frame; documented Claude-based development steps and criteria</li>
+        <li><span class="tag">Result</span>Standards rolled out company-wide; built internal tools including a code security audit agent and Ripple, a CR impact analyzer</li>
+      </ul>
+      <div class="chips"><span class="chip">Claude</span><span class="chip">Harness engineering</span><span class="chip">MCP</span><span class="chip">Codex</span></div>
+    </div>
+
+    <div class="project">
+      <div class="head"><h3>Automotive Education Platform</h3><span class="period">Aug 2026 – Nov 2026</span></div>
+      <div class="sub">Support</div>
+      <ul><li>Joined as additional staff to meet the delivery schedule and supported feature development</li></ul>
+    </div>
+
+    <div class="project">
+      <div class="head"><h3>EU Dealer Rental Service</h3><span class="period">Jun 2025 –</span></div>
+      <div class="sub">Frontend · served in 12 EU countries</div>
+      <ul>
+        <li>OAuth login and role-based access to screens and features</li>
+        <li>Search UI with autocomplete, filters and related keywords</li>
+      </ul>
+      <div class="chips"><span class="chip">React</span><span class="chip">TypeScript</span><span class="chip">OAuth</span></div>
+    </div>
+
+    <div class="project">
+      <div class="head"><h3>Automotive Customer Center</h3><span class="period">Sep 2024 – Mar 2025</span></div>
+      <div class="sub">Full-stack · backend APIs</div>
+      <ul>
+        <li>Spring backend APIs with MyBatis data access; integrations with external systems</li>
+        <li><span class="tag">Problem</span>A screen showing ~100K common codes as a tree kept rendering forever and was unusable</li>
+        <li><span class="tag">Result</span>Reworked querying and rendering in stages: endless → under 2 minutes → <b>under 10 seconds</b></li>
+      </ul>
+      <div class="chips"><span class="chip">Java</span><span class="chip">Spring</span><span class="chip">MyBatis</span><span class="chip">External APIs</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+
+    <div class="project">
+      <div class="head"><h3>Cotcha — AI Code Security Audit Agent</h3><span class="period">2026</span></div>
+      <div class="sub">Personal project · designed and built solo · <a href="https://github.com/yeomyaloo/cotcha-trail">cotcha-trail</a> · <a href="https://github.com/yeomyaloo/cotcha-net">cotcha-net</a> · <a href="https://github.com/yeomyaloo/cotcha-pocket">cotcha-pocket</a> · <a href="https://github.com/yeomyaloo/cotcha-jar">cotcha-jar</a> · <a href="https://github.com/yeomyaloo/cotcha-pinch">cotcha-pinch</a></div>
+      <div class="metric">
+        <div><b>18 / 18</b><span>Every code vulnerability in the OWASP Juice Shop key, in all 3 blind runs</span></div>
+        <div><b>11×</b><span>Faster analysis of a large Express app (120 s → 11 s)</span></div>
+        <div><b>GHSA</b><span>Real open-source vulnerability (OPanel) reported · reporter credit</span></div>
+      </div>
+      <ul>
+        <li><span class="tag">Impact</span>Audited OPanel (Java) with Cotcha, found a credential-hashing flaw (CWE-916) and disclosed it responsibly → published as GitHub Security Advisory GHSA-fc78-fx83-q5f9, fixed in v2.2.11</li>
+        <li><span class="tag">Design</span>Claude plans, judges and re-verifies; the engine builds the code graph, reads files and stores results. Traces HTTP entry points to dangerous APIs (SQL, command execution, path traversal, deserialization, SSRF, NoSQL, XSS, IDOR…)</li>
+        <li><span class="tag">Coverage</span>tree-sitter language plugins for Java, Kotlin, Python, Node.js, Go, PHP, Ruby and C# backends plus frontend JS/TS; a separate mobile plugin for Android/iOS</li>
+        <li><span class="tag">Evaluation</span>Built a blind benchmark harness with answer keys kept out of reach and scored every guidance and engine change — Juice Shop recall 65% → 82% (the ceiling), 100% run-to-run consistency, 100% recall on six per-language sample apps</li>
+        <li><span class="tag">Reliability</span>Critical and high findings are re-checked by a verifier sub-agent that did not investigate them; the tool rejects verdicts without a file:line citation</li>
+        <li><span class="tag">Detection</span>Extended to hidden ports outside the web framework, remote debuggers, reverse shells, and ports exposed by Dockerfile, docker-compose and Terraform</li>
+        <li><span class="tag">Operations</span>Split the engine into a shared library published to GitHub Packages; never runs target code; SSRF blocking and size limits when cloning repositories</li>
+      </ul>
+      <div class="chips">
+        <span class="chip">Java 17/21</span><span class="chip">tree-sitter</span><span class="chip">JavaParser</span><span class="chip">MCP</span><span class="chip">Claude Code plugin</span>
+        <span class="chip">Spring Boot</span><span class="chip">PostgreSQL</span><span class="chip">Anthropic API</span><span class="chip">React 19</span><span class="chip">TypeScript</span>
+        <span class="chip">GitHub Actions</span><span class="chip">GitHub Packages</span><span class="chip">Docker</span>
+      </div>
+    </div>
+
+    <div class="project">
+      <div class="head"><h3>Ripple — CR Impact Analyzer</h3><span class="period">2026</span></div>
+      <div class="sub">Internal AI innovation contest entry · team lead · <a href="https://github.com/yeomyaloo/ripple">github.com/yeomyaloo/ripple</a></div>
+      <ul>
+        <li><span class="tag">Problem</span>For every change request, people dug through code and documents by hand to find what it affects</li>
+        <li><span class="tag">Action</span>Designed it as RAG (retrieve related code and docs) + LLM (infer impact) + harness (run and check within a fixed frame)</li>
+        <li><span class="tag">Result</span>Led it from planning to development and finished within 4 weeks</li>
+      </ul>
+      <div class="chips"><span class="chip">RAG</span><span class="chip">LLM</span><span class="chip">Harness engineering</span></div>
+    </div>
+
+    <div class="project">
+      <div class="head"><h3>Woori Card Family Bundle Service</h3><span class="period">2024</span></div>
+      <div class="sub">Woori FIS Academy hackathon · 5-person team · <a href="https://github.com/yeomyaloo/WooriCardHackathon">github.com/yeomyaloo/WooriCardHackathon</a></div>
+      <ul><li>Applied feedback from the first round to finish the second-round build; selected as an excellent team</li></ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <table>
+      <thead><tr><th>Area</th><th>Skills</th></tr></thead>
+      <tbody>
+        <tr><th>Backend</th><td>Java, Spring Boot, Spring Security (OAuth2), MyBatis, PostgreSQL, REST APIs, Gradle, batch jobs</td></tr>
+        <tr><th>AI · Security</th><td>Claude, Anthropic API, MCP servers and plugins, harness engineering, RAG, Codex, static analysis (JavaParser, tree-sitter)</td></tr>
+        <tr><th>Frontend</th><td>React, TypeScript, JavaScript, Vite, TanStack Query, Tailwind CSS, Playwright</td></tr>
+        <tr><th>Infra</th><td>Docker, Docker Compose, nginx, Linux, GitHub Actions, GitHub Packages · learning AWS and Kubernetes (<a href="https://yeomyaloo.github.io/yeomyaloo.github.io-infra/">study blog</a>)</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Education · Certification · Awards · Security</h2>
+    <table>
+      <thead><tr><th>When</th><th>What</th></tr></thead>
+      <tbody>
+        <tr><th>Nov 2026</th><td>GitHub Security Advisory reporter credit — OPanel credential-hashing flaw (CWE-916), GHSA-fc78-fx83-q5f9, found with Cotcha</td></tr>
+        <tr><th>May 2024</th><td>Hackathon Excellence Award (Woori FIS) — Woori Card family bundle service</td></tr>
+        <tr><th>Nov 2023 – May 2024</th><td>Woori FIS Academy (2nd cohort), Cloud Engineering program — completed</td></tr>
+        <tr><th>Certification</th><td>Engineer Information Processing (Korean national IT certification)</td></tr>
+      </tbody>
+    </table>
+  </section>
+</main>
+
+<script>
+  // Experience since 2 Sep 2024. Without JavaScript the value above stays.
+  (function () {
+    var start = new Date(2024, 8, 2), now = new Date();
+    var months = (now.getFullYear() - start.getFullYear()) * 12 + (now.getMonth() - start.getMonth());
+    if (now.getDate() < start.getDate()) months -= 1;
+    if (months < 0) return;
+    var y = Math.floor(months / 12), m = months % 12, parts = [];
+    if (y) parts.push(y + (y === 1 ? ' yr' : ' yrs'));
+    if (m) parts.push(m + (m === 1 ? ' mo' : ' mos'));
+    document.getElementById('career').textContent = parts.join(' ');
+  })();
+</script>
+<footer>© 2026 Hwiju Yeom · Career Profile · <a href="https://github.com/yeomyaloo">github.com/yeomyaloo</a> · <a href="https://yeomyaloo.github.io/yeomyaloo.github.io-infra/">Study blog</a></footer>
+</body>
+</html>
