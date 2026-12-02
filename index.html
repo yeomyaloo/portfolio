@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>염휘주 · 경력기술서 (Software Engineer)</title>
+<meta name="description" content="Java·Spring 백엔드와 React를 다뤄 온 풀스택 개발자, AI 기반 개발 표준과 AI 코드 보안 점검 도구 Cotcha를 만드는 엔지니어 염휘주의 경력기술서">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+  :root {
+    --bg: #f7f8fa;
+    --card: #ffffff;
+    --text: #191f28;
+    --sub: #4e5968;
+    --muted: #8b95a1;
+    --line: #eef0f3;
+    --primary: #3182f6;
+    --primary-soft: #e8f3ff;
+    --primary-text: #1b64da;
+    --mint: #00b8a9;
+    --chip: #f2f4f6;
+    --chip-text: #4e5968;
+    --hero-1: #eaf3ff;
+    --hero-2: #f3f0ff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #101217;
+      --card: #191c23;
+      --text: #f2f4f6;
+      --sub: #c5cad3;
+      --muted: #8b95a1;
+      --line: #262a33;
+      --primary: #4c95ff;
+      --primary-soft: #1b2a44;
+      --primary-text: #8fbcff;
+      --mint: #2dd4bf;
+      --chip: #232731;
+      --chip-text: #c5cad3;
+      --hero-1: #15203a;
+      --hero-2: #1d1a33;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Pretendard Variable", "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, -apple-system, sans-serif;
+    font-size: 15.5px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+    word-break: keep-all;
+  }
+  a { color: var(--primary-text); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 880px; margin: 0 auto; }
+
+  header {
+    background: radial-gradient(1200px 400px at 10% -10%, var(--hero-1), transparent 60%),
+                radial-gradient(900px 380px at 100% 0%, var(--hero-2), transparent 60%),
+                var(--bg);
+    padding: 72px 16px 40px;
+  }
+  header h1 { margin: 0; font-size: 40px; font-weight: 800; letter-spacing: -1px; }
+  header .role { margin-top: 6px; font-size: 18px; font-weight: 600; color: var(--primary); }
+  header .meta { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 8px; font-size: 13.5px; }
+  header .meta span { background: var(--card); color: var(--sub); border: 1px solid var(--line); padding: 6px 12px; border-radius: 999px; box-shadow: 0 1px 2px rgba(0,0,0,.03); }
+
+  main { padding: 0 16px 40px; }
+  section {
+    background: var(--card);
+    border-radius: 20px;
+    padding: 32px;
+    margin-bottom: 16px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.04);
+  }
+  h2 { margin: 0 0 20px; font-size: 22px; font-weight: 800; letter-spacing: -0.4px; }
+  h3 { margin: 0; font-size: 18px; font-weight: 700; letter-spacing: -0.3px; }
+
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 20px; }
+  .card { background: var(--bg); border-radius: 14px; padding: 16px 18px; }
+  .card .k { font-size: 13px; color: var(--muted); }
+  .card .v { font-size: 17px; font-weight: 700; margin-top: 4px; }
+
+  .summary { background: var(--primary-soft); border-radius: 16px; padding: 20px 24px; }
+  .summary > strong { font-size: 13px; color: var(--primary-text); letter-spacing: .5px; }
+  .summary ul { margin: 8px 0 0; padding-left: 18px; }
+  .summary li { margin: 8px 0; color: var(--sub); }
+  .summary li::marker { color: var(--primary); }
+  .summary b { color: var(--text); }
+  .quote { margin: 18px 0 0; font-size: 16px; font-weight: 600; color: var(--text); }
+
+  .org { display: inline-block; font-size: 14px; font-weight: 600; color: var(--primary-text); background: var(--primary-soft); padding: 4px 12px; border-radius: 8px; margin: -4px 0 8px; }
+  .project { padding: 22px 0 8px; border-top: 1px solid var(--line); }
+  .project:first-of-type { border-top: 0; padding-top: 8px; }
+  .head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 12px; align-items: baseline; }
+  .period { font-size: 13.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .sub { font-size: 14px; color: var(--muted); margin: 4px 0 12px; }
+  .project ul { margin: 0 0 10px; padding-left: 18px; }
+  .project li { margin: 6px 0; color: var(--sub); }
+  .project li b { color: var(--text); }
+  .tag { display: inline-block; font-size: 12px; font-weight: 700; color: var(--primary-text); background: var(--primary-soft); padding: 0 7px; border-radius: 6px; margin-right: 6px; line-height: 1.7; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 6px; }
+  .chip { background: var(--chip); color: var(--chip-text); font-size: 12.5px; font-weight: 500; padding: 4px 10px; border-radius: 8px; }
+
+  .metric { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 6px 0 16px; }
+  .metric div { background: var(--bg); border-radius: 14px; padding: 16px; }
+  .metric b { display: block; font-size: 26px; font-weight: 800; color: var(--primary); letter-spacing: -0.5px; }
+  .metric span { font-size: 13px; color: var(--sub); }
+
+  table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
+  th, td { text-align: left; padding: 12px 4px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  tr:last-child th, tr:last-child td { border-bottom: 0; }
+  th { width: 150px; color: var(--muted); font-weight: 600; }
+  td { color: var(--sub); }
+  thead { display: none; }
+
+  footer { text-align: center; color: var(--muted); font-size: 13px; padding: 8px 16px 48px; }
+
+  @media (max-width: 680px) {
+    header { padding: 48px 16px 28px; }
+    header h1 { font-size: 32px; }
+    section { padding: 22px 18px; border-radius: 16px; }
+    .cards, .metric { grid-template-columns: 1fr; }
+    th { width: 96px; }
+  }
+  @media print {
+    body { background: #fff; }
+    header { background: none; padding: 24px 16px; }
+    section { box-shadow: none; border: 1px solid #e5e8eb; break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>염휘주</h1>
+    <div class="role">소프트웨어 엔지니어 · 풀스택 → AI 엔지니어링 · 경력기술서</div>
+    <div class="meta">
+      <span>🔗 <a href="https://github.com/yeomyaloo">github.com/yeomyaloo</a></span>
+      <span>🛠️ Java·Spring 백엔드 · React · AI 에이전트 · 코드 보안</span>
+      <span>🛡️ GitHub Security Advisory Reporter (GHSA-fc78-fx83-q5f9)</span>
+      <span>🎯 관심 분야: AX · AI · 인프라 · 보안</span>
+      <span>🎓 정보처리기사</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section>
+    <h2>경력 요약</h2>
+    <div class="cards">
+      <div class="card"><div class="k">총 경력</div><div class="v"><span id="career">약 2년 3개월</span> <span style="font-weight:400;color:var(--muted);font-size:13px">(2024.09 ~ 현재)</span></div></div>
+      <div class="card"><div class="k">현 소속</div><div class="v">클로잇 ES사업부 · 선임</div></div>
+      <div class="card"><div class="k">핵심 역량</div><div class="v">백엔드 · AI 엔지니어링</div></div>
+    </div>
+    <div class="summary">
+      <strong>Summary</strong>
+      <ul>
+        <li><b>풀스택 개발</b> — Java·Spring 백엔드 API와 React 프론트엔드를 실제 서비스에서 개발 (완성차 고객센터, 유럽 12개국 딜러 렌탈 서비스)</li>
+        <li><b>성능 개선</b> — 공통코드 약 10만 건 트리 조회를 끝없는 렌더링 → <b>10초 이내</b>로 단계적으로 단축</li>
+        <li><b>AI 개발 표준</b> — 6인 팀에서 Claude 하네스 엔지니어링 기반 AI 개발 표준의 실행 환경·인프라·도구를 맡아 전사 확산</li>
+        <li><b>AI 코드 보안</b> — 직접 만든 점검 도구 Cotcha로 실제 오픈소스 취약점을 찾아 제보, GitHub Security Advisory로 수용돼 <b>Reporter 크레딧</b></li>
+      </ul>
+      <p class="quote">"AI가 정해진 틀 안에서 일하게 만들고, 그 결과를 숫자로 검증하는 엔지니어."</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>경력</h2>
+    <div class="org">클로잇 · ES사업부 선임 (2024.09 ~ 현재)</div>
+
+    <div class="project">
+      <div class="head"><h3>AI 기반 개발 표준 정립</h3><span class="period">2026 ~ 현재</span></div>
+      <div class="sub">6인 팀 · 인프라·개발 담당</div>
+      <ul>
+        <li><span class="tag">과제</span>Claude, Codex 등 여러 AI 도구를 쓰는 조직에 공통 개발 표준이 필요</li>
+        <li><span class="tag">행동</span>AI가 정해진 틀 안에서 일하도록 실행 환경과 규칙을 설계하고, Claude 기반 개발 절차·기준을 문서화</li>
+        <li><span class="tag">결과</span>개발 표준을 전사에 확산, 사내 도구로 코드 보안 점검 에이전트·CR 영향도 분석기 Ripple 개발</li>
+      </ul>
+      <div class="chips"><span class="chip">Claude</span><span class="chip">하네스 엔지니어링</span><span class="chip">MCP</span><span class="chip">Codex</span></div>
+    </div>
+
+    <div class="project">
+      <div class="head"><h3>완성차 교육 플랫폼</h3><span class="period">2026.08 ~ 2026.11</span></div>
+      <div class="sub">지원 투입</div>
+      <ul><li>교육 플랫폼 개발 일정에 맞춰 지원 인력으로 투입, 기능 개발 지원</li></ul>
+    </div>
+
+    <div class="project">
+      <div class="head"><h3>딜러 렌탈 서비스 (EU Dealer Rental Service)</h3><span class="period">2025.06 ~</span></div>
+      <div class="sub">프론트엔드 · 유럽 12개국 서비스</div>
+      <ul>
+        <li>OAuth 로그인 연동과 권한별 화면·기능 접근 제어 구현</li>
+        <li>자동완성·필터·연관검색어를 갖춘 검색 UI 개발</li>
+      </ul>
+      <div class="chips"><span class="chip">React</span><span class="chip">TypeScript</span><span class="chip">OAuth</span></div>
+    </div>
+
+    <div class="project">
+      <div class="head"><h3>완성차 고객센터</h3><span class="period">2024.09 ~ 2025.03</span></div>
+      <div class="sub">풀스택 · 백엔드 API 중심</div>
+      <ul>
+        <li>Spring 기반 고객센터 백엔드 API 개발, MyBatis로 데이터 조회·처리, 외부 시스템 API 연동</li>
+        <li><span class="tag">과제</span>약 10만 건의 공통코드를 트리로 보여 주는 화면이 끝없이 렌더링되어 사용 불가</li>
+        <li><span class="tag">결과</span>조회·렌더링 구조를 단계적으로 개선해 끝없는 렌더링 → 2분 이내 → <b>10초 이내</b></li>
+      </ul>
+      <div class="chips"><span class="chip">Java</span><span class="chip">Spring</span><span class="chip">MyBatis</span><span class="chip">외부 API 연동</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>주요 프로젝트</h2>
+
+    <div class="project">
+      <div class="head"><h3>Cotcha — AI 코드 보안 점검 에이전트</h3><span class="period">2026</span></div>
+      <div class="sub">개인 프로젝트 · 기획·설계·개발 단독 · <a href="https://github.com/yeomyaloo/cotcha-trail">cotcha-trail</a> · <a href="https://github.com/yeomyaloo/cotcha-net">cotcha-net</a> · <a href="https://github.com/yeomyaloo/cotcha-pocket">cotcha-pocket</a> · <a href="https://github.com/yeomyaloo/cotcha-jar">cotcha-jar</a> · <a href="https://github.com/yeomyaloo/cotcha-pinch">cotcha-pinch</a></div>
+      <div class="metric">
+        <div><b>18 / 18</b><span>OWASP Juice Shop 블라인드 3회 모두, 정답의 코드 취약점 전부 발견</span></div>
+        <div><b>11배</b><span>대형 Express 앱 분석 120초 → 11초 (엔진 병목 제거)</span></div>
+        <div><b>GHSA</b><span>실제 오픈소스(OPanel) 취약점 제보 · Reporter 크레딧</span></div>
+      </div>
+      <ul>
+        <li><span class="tag">성과</span>Cotcha로 OPanel(Java)을 점검해 자격증명 해싱 결함(CWE-916)을 찾아 책임있게 제보 → GitHub Security Advisory(GHSA-fc78-fx83-q5f9)로 수용, v2.2.11에서 수정</li>
+        <li><span class="tag">설계</span>Claude는 계획·판단·재검증, 분석 엔진은 코드 그래프·파일 읽기·결과 저장을 맡도록 역할 분리. HTTP 진입점 → 위험 API 경로 추적 (SQL·명령 실행·경로 조작·역직렬화·SSRF·NoSQL·XSS·IDOR 등)</li>
+        <li><span class="tag">확장</span>tree-sitter 기반 언어 플러그인으로 Java·Kotlin·Python·Node.js·Go·PHP·Ruby·C# 백엔드와 프론트엔드 JS/TS 분석, 모바일(Android/iOS) 플러그인 분리</li>
+        <li><span class="tag">검증</span>정답 파일을 분리한 블라인드 벤치마크 하네스를 만들어 지침·엔진 변경을 회차마다 채점 — Juice Shop 재현율 65% → 82%(상한), 실행 간 일관성 100%, 언어별 예제 앱 6개 재현율 100%</li>
+        <li><span class="tag">신뢰성</span>조사하지 않은 검증 서브에이전트로 critical·high 발견을 독립 재검증, 코드 근거(파일:줄) 없는 판정은 도구가 거절</li>
+        <li><span class="tag">탐지</span>웹 프레임워크 밖의 숨은 포트·원격 디버거·리버스 셸, Dockerfile·compose·Terraform 포트 노출까지 탐지 범위 확장</li>
+        <li><span class="tag">운영</span>공용 엔진을 라이브러리로 분리해 GitHub Packages로 버전 배포, 대상 코드 미실행·저장소 복제 시 SSRF 차단 등 안전장치</li>
+      </ul>
+      <div class="chips">
+        <span class="chip">Java 17·21</span><span class="chip">tree-sitter</span><span class="chip">JavaParser</span><span class="chip">MCP</span><span class="chip">Claude Code 플러그인</span>
+        <span class="chip">Spring Boot</span><span class="chip">PostgreSQL</span><span class="chip">Anthropic API</span><span class="chip">React 19</span><span class="chip">TypeScript</span>
+        <span class="chip">GitHub Actions</span><span class="chip">GitHub Packages</span><span class="chip">Docker</span>
+      </div>
+    </div>
+
+    <div class="project">
+      <div class="head"><h3>Ripple — CR 영향도 분석기</h3><span class="period">2026</span></div>
+      <div class="sub">사내 AI 업무혁신 콘테스트 출품 · 팀 리더 · <a href="https://github.com/yeomyaloo/ripple">github.com/yeomyaloo/ripple</a></div>
+      <ul>
+        <li><span class="tag">과제</span>변경 요청(CR)마다 사람이 코드와 문서를 뒤져 영향 범위를 찾아야 했음</li>
+        <li><span class="tag">행동</span>RAG(관련 코드·문서 검색) + LLM(영향 범위 추론) + 하네스(실행·검증 틀) 구조로 설계</li>
+        <li><span class="tag">결과</span>팀 리더로 기획부터 개발까지 주도해 4주 안에 완성</li>
+      </ul>
+      <div class="chips"><span class="chip">RAG</span><span class="chip">LLM</span><span class="chip">하네스 엔지니어링</span></div>
+    </div>
+
+    <div class="project">
+      <div class="head"><h3>우리카드 가족결합 서비스</h3><span class="period">2024</span></div>
+      <div class="sub">우리FIS 아카데미 융합해커톤 · 5인 팀 · <a href="https://github.com/yeomyaloo/WooriCardHackathon">github.com/yeomyaloo/WooriCardHackathon</a></div>
+      <ul><li>1차 해커톤 피드백을 반영해 2차 결과물 완성, 융합해커톤 우수팀 선정</li></ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>기술 스택</h2>
+    <table>
+      <thead><tr><th>분류</th><th>보유 기술</th></tr></thead>
+      <tbody>
+        <tr><th>백엔드</th><td>Java, Spring Boot, Spring Security(OAuth2), MyBatis, PostgreSQL, REST API, Gradle, 배치</td></tr>
+        <tr><th>AI · 보안</th><td>Claude, Anthropic API, MCP 서버·플러그인, 하네스 엔지니어링, RAG, Codex, 정적 분석(JavaParser, tree-sitter)</td></tr>
+        <tr><th>프론트엔드</th><td>React, TypeScript, JavaScript, Vite, TanStack Query, Tailwind CSS, Playwright</td></tr>
+        <tr><th>인프라</th><td>Docker, Docker Compose, nginx, Linux, GitHub Actions, GitHub Packages · AWS·Kubernetes 학습 중</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>교육 · 자격 · 수상 · 보안 기여</h2>
+    <table>
+      <thead><tr><th>시기</th><th>내용</th></tr></thead>
+      <tbody>
+        <tr><th>2026.11</th><td>GitHub Security Advisory Reporter 크레딧 — OPanel 자격증명 해싱 결함(CWE-916), GHSA-fc78-fx83-q5f9, 직접 만든 Cotcha로 발견</td></tr>
+        <tr><th>2024.05</th><td>우리FIS 아카데미 융합해커톤 우수상 (우리에프아이에스) — 우리카드 가족결합 서비스</td></tr>
+        <tr><th>2023.11 ~ 2024.05</th><td>우리FIS 아카데미 2기 클라우드 엔지니어링 과정 수료</td></tr>
+        <tr><th>자격</th><td>정보처리기사</td></tr>
+      </tbody>
+    </table>
+  </section>
+</main>
+
+<script>
+  // 입사일(2024-09-02)부터 오늘까지의 경력을 계산한다. 스크립트가 꺼져 있으면 위에 적은 값이 그대로 보인다.
+  (function () {
+    var start = new Date(2024, 8, 2), now = new Date();
+    var months = (now.getFullYear() - start.getFullYear()) * 12 + (now.getMonth() - start.getMonth());
+    if (now.getDate() < start.getDate()) months -= 1;
+    if (months < 0) return;
+    var y = Math.floor(months / 12), m = months % 12;
+    document.getElementById('career').textContent = '약 ' + (y ? y + '년 ' : '') + (m ? m + '개월' : '').trim();
+  })();
+</script>
+<footer>© 2026 염휘주 · 경력기술서 · <a href="https://github.com/yeomyaloo">github.com/yeomyaloo</a></footer>
+</body>
+</html>
