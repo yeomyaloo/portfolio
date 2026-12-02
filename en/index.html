@@ -182,18 +182,17 @@
 
     <div class="project">
       <div class="head"><h3>AI-Based Development Standards</h3><span class="period">2026 – present</span></div>
-      <div class="sub">6-person team · infra &amp; development</div>
+      <div class="sub">6-person team · infra &amp; development · validated on Power-star, the project chosen to apply the standard company-wide</div>
       <ul>
-        <li><span class="tag">Problem</span>Teams using Claude, Codex and other AI tools needed a shared way of working</li>
-        <li><span class="tag">Action</span>Designed the runtime and rules that keep AI inside a defined frame; documented Claude-based development steps and criteria</li>
+        <li><span class="tag">Problem</span>A company using Claude, Codex and other AI tools needed one shared development standard</li>
+        <li><span class="tag">Harness</span>Designed the CLAUDE.md rules and development steps that keep AI inside a defined frame — shared-module rules, and a branch/PR rule where AI agents open PRs and humans merge</li>
+        <li><span class="tag">Runtime</span>Configured the runtime environment and permission scope for AI tools such as Claude Code</li>
+        <li><span class="tag">Measure</span>Built a way to log AI work time per stage (analysis, design, build, verify, commit, review, fix) and drew improvement items from 34 retrospective cases</li>
         <li><span class="tag">Result</span>Standards rolled out company-wide; built internal tools including a code security audit agent and Ripple, a CR impact analyzer</li>
       </ul>
       <div class="chips"><span class="chip">Claude</span><span class="chip">Harness engineering</span><span class="chip">MCP</span><span class="chip">Codex</span></div>
-    </div>
 
-    <div class="project">
-      <div class="head"><h3>Power-star TF — Internal Company-wide Service</h3><span class="period">Aug 2026 – Jan 2027 (planned)</span></div>
-      <div class="sub">3 developers · server infrastructure owner (common modules, security, infra)</div>
+      <div class="sub" style="margin-top:16px"><b>Pilot project · Power-star</b> — internal service for company-wide rollout · Aug 2026 – Jan 2027 (planned) · server infrastructure owner among 3 developers (common modules, security, infra)</div>
       <ul>
         <li><span class="tag">Setup</span>Built the dev server with Docker Compose (5 services); exposed a single public port through Nginx and bound DB, Redis and batch to localhost only</li>
         <li><span class="tag">CI/CD</span>Built CI, auto-deploy and rollback on a GitHub Actions self-hosted runner — commit-SHA image tags, rollback to the last deploy that passed health checks</li>

@@ -182,18 +182,17 @@
 
     <div class="project">
       <div class="head"><h3>AI 기반 개발 표준 정립</h3><span class="period">2026 ~ 현재</span></div>
-      <div class="sub">6인 팀 · 인프라·개발 담당</div>
+      <div class="sub">6인 팀 · 인프라·개발 담당 · 표준을 전사 적용 프로젝트 '파워스타'에 실제로 적용해 검증</div>
       <ul>
-        <li><span class="tag">과제</span>Claude, Codex 등 여러 AI 도구를 쓰는 조직에 공통 개발 표준이 필요</li>
-        <li><span class="tag">행동</span>AI가 정해진 틀 안에서 일하도록 실행 환경과 규칙을 설계하고, Claude 기반 개발 절차·기준을 문서화</li>
+        <li><span class="tag">과제</span>Claude, Codex 등 여러 AI 도구를 쓰는 회사 전체에 공통 개발 표준이 필요</li>
+        <li><span class="tag">하네스</span>AI가 정해진 틀 안에서 일하도록 CLAUDE.md 규칙·개발 절차를 설계 — 공통 모듈 사용 규칙, AI 에이전트가 PR을 만들고 병합은 사람이 하는 브랜치·PR 규칙</li>
+        <li><span class="tag">실행 환경</span>AI 도구(Claude Code 등)가 쓸 실행 환경과 권한 범위를 구성</li>
+        <li><span class="tag">측정</span>AI 작업 시간을 분석·설계·구현·검증·커밋·리뷰·수정 단계별로 기록하는 측정 체계를 만들고, 회고 사례 34건에서 개선 항목 도출</li>
         <li><span class="tag">결과</span>개발 표준을 전사에 확산, 사내 도구로 코드 보안 점검 에이전트·CR 영향도 분석기 Ripple 개발</li>
       </ul>
       <div class="chips"><span class="chip">Claude</span><span class="chip">하네스 엔지니어링</span><span class="chip">MCP</span><span class="chip">Codex</span></div>
-    </div>
 
-    <div class="project">
-      <div class="head"><h3>파워스타 TF — 사내 전사 배포 대상 서비스</h3><span class="period">2026.08 ~ 2027.01 (예정)</span></div>
-      <div class="sub">개발자 3인 · 서버 인프라 담당 (공통·보안·인프라)</div>
+      <div class="sub" style="margin-top:16px"><b>적용 프로젝트 · 파워스타</b> — 사내 전사 배포 대상 서비스 · 2026.08 ~ 2027.01 (예정) · 개발자 3인 중 서버 인프라 담당 (공통·보안·인프라)</div>
       <ul>
         <li><span class="tag">구성</span>Docker Compose로 개발 서버(서비스 5개)를 구성, 외부 공개 포트는 Nginx 하나로 줄이고 DB·Redis·배치는 내부에만 바인딩</li>
         <li><span class="tag">CI/CD</span>GitHub Actions self-hosted runner로 CI·자동 배포·롤백 구축 — 커밋 SHA 이미지 태그, 헬스체크 통과 이력 기준 롤백</li>
